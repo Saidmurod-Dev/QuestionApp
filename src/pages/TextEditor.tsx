@@ -1,8 +1,10 @@
-import { useState, useEffect } from 'react'
+"use client"
+
+import { useState } from 'react'
 import { useRouter } from "next/navigation"
 import { useAuth } from '../context/AuthContext'
 import { useTests } from '../context/TestContext'
-import { Test, Question, Answer, TestSettings } from '../types/test'
+import { Test, Question , TestSettings } from '../types/test'
 import { Button } from '../components/ui/button'
 import { Input } from '../components/ui/input'
 import { Textarea } from '../components/ui/textarea'
